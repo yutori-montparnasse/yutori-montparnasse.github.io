@@ -613,3 +613,41 @@ footer {
   left: -170%;
   top: -57.407407%;
 }
+
+/* 大忘年会の視聴リンク：画像と案内文を、ひとつのクリック領域にします。 */
+.premiere-card {
+  display: block;
+  width: 100%;
+  margin-top: 24px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--pink);
+  background: var(--ink);
+  text-decoration: none;
+}
+
+/* サムネイルは画像全体を表示し、画面幅に合わせて縮小します。 */
+.premiere-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.premiere-card-caption {
+  display: block;
+  padding: 16px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.premiere-card:hover .premiere-card-caption,
+.premiere-card:focus-visible .premiere-card-caption {
+  text-decoration: underline;
+}
+
+.premiere-card:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
