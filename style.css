@@ -651,3 +651,23 @@ footer {
   outline: 3px solid currentColor;
   outline-offset: 4px;
 }
+
+/* プレゼントの実物写真：スマートフォンでは画面幅に合わせて縮小します。 */
+.giveaway-photo {
+  width: 100%;
+  max-width: 420px;
+  margin: 24px 0;
+}
+
+.giveaway-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.giveaway-photo figcaption {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.7;
+}
